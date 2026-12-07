@@ -2,7 +2,7 @@
 
 HUMAN WRITTEN SECTION:
 
-Hello! This is my fan-made VR mod for **Inscryption** (Act 1 and Kaycee's Mod) for **SteamVR**. The programming for this project was done with Claude, which I HEAVILY supervised and regularly assured the quality of.
+Hello! This is my stable, deeply interactive fan-made VR mod for **Inscryption** (Act 1 and Kaycee's Mod) for **SteamVR**. The programming for this project was done with Claude, which I HEAVILY supervised and regularly assured the quality of.
 
 Everything is physical, and I try to enhance VR interactions where possible. I really wanted this mod to feel like more than just pointing at things with a ray, and actually feel like it was made for VR. This should feel very interactive and detailed (within reason of course). Includes performance settings, and should be quite optimized even without them. Everything goes through the game's own rules and save files, and the mod never patches game code.
 
