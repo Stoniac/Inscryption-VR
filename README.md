@@ -89,7 +89,7 @@ Everything else, including switches for each individual system, is in `BepInEx/c
 ## Troubleshooting
 
 - **Nothing shows in the headset.** Check that SteamVR was running before the game started (or add `-vr` to the launch options), and that `-novr` isn't in them. Playing standalone under Proton, use `-vr`, since the game can't see SteamVR's processes there. Look in `BepInEx/LogOutput.log` for lines starting with `[Info   :Inscryption VR]`.
-- **Low framerate, or playing standalone on a Steam Frame.** Set **Optimization** to Balanced or Standalone in the Performance tab and lower Render quality. Turn on **Timing log** to write per-frame timings to the log.
+- **Low framerate, or playing standalone.** Set **Optimization** to Balanced or Standalone in the Performance tab and lower Render quality. Turn on **Timing log** to write per-frame timings to the log.
 - **The view is too high, too low or the wrong size.** Change **Seat height** and **World size** in the View tab, then recenter with F8 or your headset's recenter.
 - **Hands feel misaligned.** Adjust **Hand angle** and **Hand size** in the Hands tab, or switch Hand style.
 - **Bug reports.** Please attach `BepInEx/LogOutput.log` and name your headset and how it's connected. Turning on `Diagnostics.VerboseLogging` in the config makes the log more detailed.
